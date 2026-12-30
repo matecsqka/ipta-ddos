@@ -8,8 +8,6 @@ on:
       concurrency:
         description: "Egyidejű kapcsolat/runner (default 500)"
         default: "500"
-  schedule:
-    - cron: "*/15 * * * *"   # minden 15 percben önújraindít
 permissions:
   contents: read
 jobs:
